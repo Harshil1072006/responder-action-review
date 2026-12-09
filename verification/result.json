@@ -1,0 +1,31 @@
+{
+  "role": "Amigo Security Operations Intern",
+  "project": "responder-action-review",
+  "tests_passed": 6,
+  "scenarios": {
+    "demo": {
+      "fixture_sha256": "9b3a3af796f4c4410b1410c916287dccd2b3072ae9d9c07786d3b6ac20df8566",
+      "output_sha256": "80b198972b29a96a02ceb215113b3175d898e3fc3b21c3cd70e60e68f7972270",
+      "repeat_runs_identical": true,
+      "top_level_output": [
+        "accepted",
+        "cases",
+        "issues",
+        "review_needed",
+        "trail"
+      ]
+    },
+    "extended": {
+      "fixture_sha256": "b21816bb36b272672dd438d421533edc66e06ce0e30f552c1fceb7c96c3b7bd5",
+      "output_sha256": "d8b9dce2fe0f9383358bc5880f82a02ead333af3766d35242a81d41c9932f314",
+      "repeat_runs_identical": true,
+      "top_level_output": [
+        "accepted",
+        "cases",
+        "issues",
+        "review_needed",
+        "trail"
+      ]
+    }
+  }
+}

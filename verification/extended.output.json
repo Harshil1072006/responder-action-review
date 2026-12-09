@@ -1,0 +1,118 @@
+{
+  "accepted": 3,
+  "cases": {
+    "I1": {
+      "owner": "Jaya",
+      "state": "contain"
+    }
+  },
+  "issues": [
+    {
+      "action": "A3",
+      "codes": [
+        "evidence_not_yet_captured"
+      ],
+      "incident": "I1"
+    },
+    {
+      "action": "A5",
+      "codes": [
+        "stale_expected_state"
+      ],
+      "incident": "I1"
+    }
+  ],
+  "review_needed": 2,
+  "trail": [
+    {
+      "accepted": true,
+      "action": "A1",
+      "actor": "Jaya",
+      "after": {
+        "owner": "Jaya",
+        "state": "open"
+      },
+      "at_utc": "2026-01-01T13:00:00+00:00",
+      "before": null,
+      "evidence": [],
+      "incident": "I1",
+      "kind": "open"
+    },
+    {
+      "accepted": true,
+      "action": "A2",
+      "actor": "Jaya",
+      "after": {
+        "owner": "Jaya",
+        "state": "triage"
+      },
+      "at_utc": "2026-01-01T13:03:00+00:00",
+      "before": {
+        "owner": "Jaya",
+        "state": "open"
+      },
+      "evidence": [
+        "N1"
+      ],
+      "incident": "I1",
+      "kind": "triage"
+    },
+    {
+      "accepted": false,
+      "action": "A3",
+      "actor": "Jaya",
+      "after": {
+        "owner": "Jaya",
+        "state": "triage"
+      },
+      "at_utc": "2026-01-01T13:05:00+00:00",
+      "before": {
+        "owner": "Jaya",
+        "state": "triage"
+      },
+      "evidence": [
+        "N2"
+      ],
+      "incident": "I1",
+      "kind": "handoff"
+    },
+    {
+      "accepted": true,
+      "action": "A4",
+      "actor": "Jaya",
+      "after": {
+        "owner": "Jaya",
+        "state": "contain"
+      },
+      "at_utc": "2026-01-01T13:06:00+00:00",
+      "before": {
+        "owner": "Jaya",
+        "state": "triage"
+      },
+      "evidence": [
+        "N2"
+      ],
+      "incident": "I1",
+      "kind": "contain"
+    },
+    {
+      "accepted": false,
+      "action": "A5",
+      "actor": "Jaya",
+      "after": {
+        "owner": "Jaya",
+        "state": "contain"
+      },
+      "at_utc": "2026-01-01T13:07:00+00:00",
+      "before": {
+        "owner": "Jaya",
+        "state": "contain"
+      },
+      "evidence": [
+        "N2"
+      ],
+      "incident": "I1",
+      "kind": "close"
+    }
+  ]
+}

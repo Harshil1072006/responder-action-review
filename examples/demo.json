@@ -1,0 +1,51 @@
+{
+  "evidence": [
+    {
+      "id": "N1"
+    },
+    {
+      "id": "N2"
+    }
+  ],
+  "actions": [
+    {
+      "id": "A1",
+      "at": "2026-01-01T13:00:00Z",
+      "incident": "I1",
+      "kind": "open",
+      "owner": "Jaya"
+    },
+    {
+      "id": "A2",
+      "at": "2026-01-01T13:03:00Z",
+      "incident": "I1",
+      "kind": "triage",
+      "owner": "Jaya",
+      "evidence": [
+        "N1"
+      ]
+    },
+    {
+      "id": "A3",
+      "at": "2026-01-01T13:05:00Z",
+      "incident": "I1",
+      "kind": "handoff",
+      "owner": "Jaya",
+      "next_owner": "Ravi",
+      "next_action": "",
+      "evidence": [
+        "N2"
+      ]
+    },
+    {
+      "id": "A4",
+      "at": "2026-01-01T13:06:00Z",
+      "incident": "I1",
+      "kind": "contain",
+      "owner": "Ravi",
+      "evidence": [
+        "N2"
+      ]
+    }
+  ]
+}

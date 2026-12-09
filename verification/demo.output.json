@@ -1,0 +1,99 @@
+{
+  "accepted": 2,
+  "cases": {
+    "I1": {
+      "owner": "Jaya",
+      "state": "triage"
+    }
+  },
+  "issues": [
+    {
+      "action": "A3",
+      "codes": [
+        "next_action_missing"
+      ],
+      "incident": "I1"
+    },
+    {
+      "action": "A4",
+      "codes": [
+        "owner_mismatch"
+      ],
+      "incident": "I1"
+    }
+  ],
+  "review_needed": 2,
+  "trail": [
+    {
+      "accepted": true,
+      "action": "A1",
+      "actor": "Jaya",
+      "after": {
+        "owner": "Jaya",
+        "state": "open"
+      },
+      "at_utc": "2026-01-01T13:00:00+00:00",
+      "before": null,
+      "evidence": [],
+      "incident": "I1",
+      "kind": "open"
+    },
+    {
+      "accepted": true,
+      "action": "A2",
+      "actor": "Jaya",
+      "after": {
+        "owner": "Jaya",
+        "state": "triage"
+      },
+      "at_utc": "2026-01-01T13:03:00+00:00",
+      "before": {
+        "owner": "Jaya",
+        "state": "open"
+      },
+      "evidence": [
+        "N1"
+      ],
+      "incident": "I1",
+      "kind": "triage"
+    },
+    {
+      "accepted": false,
+      "action": "A3",
+      "actor": "Jaya",
+      "after": {
+        "owner": "Jaya",
+        "state": "triage"
+      },
+      "at_utc": "2026-01-01T13:05:00+00:00",
+      "before": {
+        "owner": "Jaya",
+        "state": "triage"
+      },
+      "evidence": [
+        "N2"
+      ],
+      "incident": "I1",
+      "kind": "handoff"
+    },
+    {
+      "accepted": false,
+      "action": "A4",
+      "actor": "Ravi",
+      "after": {
+        "owner": "Jaya",
+        "state": "triage"
+      },
+      "at_utc": "2026-01-01T13:06:00+00:00",
+      "before": {
+        "owner": "Jaya",
+        "state": "triage"
+      },
+      "evidence": [
+        "N2"
+      ],
+      "incident": "I1",
+      "kind": "contain"
+    }
+  ]
+}

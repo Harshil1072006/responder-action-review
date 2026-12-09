@@ -1,0 +1,67 @@
+{
+  "evidence": [
+    {
+      "id": "N1",
+      "incident": "I1",
+      "captured_at": "2026-01-01T13:01:00Z"
+    },
+    {
+      "id": "N2",
+      "incident": "I1",
+      "captured_at": "2026-01-01T13:05:20Z"
+    }
+  ],
+  "actions": [
+    {
+      "id": "A1",
+      "at": "2026-01-01T13:00:00Z",
+      "incident": "I1",
+      "kind": "open",
+      "owner": "Jaya"
+    },
+    {
+      "id": "A2",
+      "at": "2026-01-01T13:03:00Z",
+      "incident": "I1",
+      "kind": "triage",
+      "owner": "Jaya",
+      "evidence": [
+        "N1"
+      ]
+    },
+    {
+      "id": "A3",
+      "at": "2026-01-01T13:05:00Z",
+      "incident": "I1",
+      "kind": "handoff",
+      "owner": "Jaya",
+      "next_owner": "Ravi",
+      "next_action": "Review the isolated endpoint",
+      "evidence": [
+        "N2"
+      ]
+    },
+    {
+      "id": "A4",
+      "at": "2026-01-01T13:06:00Z",
+      "incident": "I1",
+      "kind": "contain",
+      "owner": "Jaya",
+      "evidence": [
+        "N2"
+      ],
+      "expected_state": "triage"
+    },
+    {
+      "id": "A5",
+      "at": "2026-01-01T13:07:00Z",
+      "incident": "I1",
+      "kind": "close",
+      "owner": "Jaya",
+      "evidence": [
+        "N2"
+      ],
+      "expected_state": "triage"
+    }
+  ]
+}
